@@ -395,6 +395,20 @@
   .article-cta p{margin:0;color:rgba(255,255,255,.75);font-size:.95rem;}
   .article-meta{font-size:.85rem;color:var(--ink-soft);margin:0 0 8px;}
   @media (max-width:960px){.blog-grid{grid-template-columns:1fr;}}
+
+  /* ---------- Motor del blog: Extensión CIPP ---------- */
+  .blog-ext{display:flex;align-items:center;justify-content:space-between;gap:24px;background:var(--paper-raised);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;margin-top:26px;}
+  @media(max-width:700px){.blog-ext{flex-direction:column;align-items:flex-start;}}
+  .ext-group{margin-top:44px;}
+  .ext-group h2{font-family:var(--serif);font-size:1.5rem;font-weight:600;margin:0 0 6px;}
+  .ext-group .ext-group-lead{color:var(--ink-soft);font-size:.95rem;margin:0 0 22px;}
+  .ext-entry{border-left:3px solid var(--gold);padding:2px 0 2px 18px;margin:0 0 26px;}
+  .ext-entry .ext-tag{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--gold-deep);}
+  .ext-entry h3{font-family:var(--serif);font-size:1.16rem;font-weight:600;margin:6px 0 8px;line-height:1.35;}
+  .ext-entry .ext-meta{font-size:.86rem;color:var(--ink-soft);margin:0 0 10px;}
+  .ext-entry p{margin:0 0 8px;color:var(--ink);}
+  .ext-entry .ext-src{font-size:.82rem;color:var(--ink-soft);}
+  .ext-entry a{color:var(--gold-deep);font-weight:600;}
 </style>
 <script defer src="/cipp-analytics.js"></script>
 </head>
@@ -414,6 +428,7 @@
       <a href="../index.html#equipo">Equipo</a>
       <a href="../index.html#publicaciones">Publicaciones</a>
       <a href="../blog/index.html">Blog</a>
+      <a href="https://aula.cipp-chile.cl">Aula</a>
       <a href="../index.html#noticias">Noticias</a>
     </nav>
     <a href="../index.html#contacto" class="nav-cta">Contacto</a>
@@ -427,6 +442,7 @@
     <a href="../index.html#equipo">Equipo</a>
     <a href="../index.html#publicaciones">Publicaciones</a>
     <a href="../blog/index.html">Blog</a>
+    <a href="https://aula.cipp-chile.cl">Aula</a>
     <a href="../index.html#noticias">Noticias</a>
     <a href="../index.html#contacto">Contacto</a>
   </nav>
@@ -438,6 +454,18 @@
     <h2>Piso pélvico, explicado en simple</h2>
     <p class="section-lead">Escribimos sobre los problemas de piso pélvico con las palabras que usan las personas cuando nos cuentan lo que les pasa. Sin vergüenza y sin tecnicismos innecesarios.</p>
     <div class="blog-grid">
+      <a class="blog-card" href="tvt-o-tot-elegir-malla-suburetral/">
+        <span class="news-tag">Formación</span>
+        <h3>TVT o TOT: cómo elegir la malla suburetral y por qué no son intercambiables</h3>
+        <p>Las dos vías curan parecido a corto plazo; lo que cambia es el perfil de complicaciones y el largo plazo. Repaso de la evidencia y de cómo se decide en el CIPP.</p>
+        <span class="blog-more">Leer artículo →</span>
+      </a>
+      <a class="blog-card" href="se-me-cayo-la-vejiga/">
+        <span class="news-tag">Prolapso</span>
+        <h3>«Se me cayó la vejiga»: qué significa eso y qué se puede hacer</h3>
+        <p>Esa sensación de que algo baja o de tener un bulto no significa que la vejiga se salga. Te explicamos qué es un prolapso y qué se puede hacer.</p>
+        <span class="blog-more">Leer artículo →</span>
+      </a>
       <a class="blog-card" href="me-estoy-haciendo-pipi/">
         <span class="news-tag">Incontinencia urinaria</span>
         <h3>«Me estoy haciendo pipí sin querer»: qué está pasando y qué se puede hacer</h3>
@@ -456,6 +484,14 @@
         <p>Esa sensación de peso o de que algo sobresale puede ser un prolapso. Te contamos qué es y cómo se trata.</p>
         <span class="blog-more">Leer artículo →</span>
       </a>
+    </div>
+    <div class="blog-ext">
+      <div>
+        <p class="kicker" style="margin-bottom:6px;">Extensión CIPP</p>
+        <h3 style="font-family:var(--serif);margin:0 0 8px;font-size:1.3rem;font-weight:600;">Lo que el equipo publica, enseña y lleva fuera</h3>
+        <p style="color:var(--ink-soft);margin:0;">Publicaciones recientes con su DOI, clases y actividades docentes, y salidas de extensión.</p>
+      </div>
+      <a class="btn btn-gold" href="extension/">Ver Extensión CIPP</a>
     </div>
   </div>
 </section>
