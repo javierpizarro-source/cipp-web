@@ -1,22 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://cipp-chile.cl/</loc>
-    <lastmod>2026-09-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <url><loc>https://cipp-chile.cl/areas/vejiga-hiperactiva/</loc><lastmod>2026-09-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://cipp-chile.cl/areas/cirugia-reconstructiva-piso-pelvico/</loc><lastmod>2026-09-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://cipp-chile.cl/areas/complicaciones-quirurgicas-mallas/</loc><lastmod>2026-09-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://cipp-chile.cl/areas/cirugia-laparoscopica/</loc><lastmod>2026-09-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://cipp-chile.cl/areas/neuromodulacion-sacra/</loc><lastmod>2026-09-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://cipp-chile.cl/areas/urologia-reconstructiva-fistulas/</loc><lastmod>2026-09-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://cipp-chile.cl/areas/incontinencia-urinaria-femenina/</loc><lastmod>2026-09-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://cipp-chile.cl/areas/disfunciones-sexuales/</loc><lastmod>2026-09-24</lastmod><priority>0.8</priority></url>
-  <url><loc>https://cipp-chile.cl/blog/</loc><lastmod>2026-09-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://cipp-chile.cl/blog/me-estoy-haciendo-pipi/</loc><lastmod>2026-09-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://cipp-chile.cl/blog/me-hago-caca/</loc><lastmod>2026-09-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://cipp-chile.cl/blog/siento-que-me-baja-algo/</loc><lastmod>2026-09-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/</loc><lastmod>2026-12-21</lastmod><priority>1.0</priority></url>
+  <url><loc>https://cipp-chile.cl/blog/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/blog/extension/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/diario/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/1-orientacion-sintomas.html</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/areas/vejiga-hiperactiva/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/areas/cirugia-reconstructiva-piso-pelvico/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/areas/complicaciones-quirurgicas-mallas/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/areas/cirugia-laparoscopica/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/areas/neuromodulacion-sacra/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/areas/urologia-reconstructiva-fistulas/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/areas/incontinencia-urinaria-femenina/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/areas/disfunciones-sexuales/</loc><lastmod>2026-12-21</lastmod><priority>0.8</priority></url>
+  <url><loc>https://cipp-chile.cl/blog/me-estoy-haciendo-pipi/</loc><lastmod>2026-09-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://cipp-chile.cl/blog/me-hago-caca/</loc><lastmod>2026-09-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://cipp-chile.cl/blog/siento-que-me-baja-algo/</loc><lastmod>2026-09-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://cipp-chile.cl/blog/tvt-o-tot-elegir-malla-suburetral/</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
+  <url><loc>https://cipp-chile.cl/blog/se-me-cayo-la-vejiga/</loc><lastmod>2026-12-22</lastmod><priority>0.7</priority></url>
 </urlset>
