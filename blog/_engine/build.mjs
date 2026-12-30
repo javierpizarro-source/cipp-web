@@ -195,7 +195,7 @@ ${html}
 /* ---------------- sitemap ---------------- */
 function renderSitemap(posts) {
   const hoy = new Date().toISOString().slice(0, 10);
-  const fijas = ['', 'blog/', 'blog/extension/', 'diario/', '1-orientacion-sintomas.html'];
+  const fijas = ['', 'blog/', 'blog/extension/', '1-orientacion-sintomas.html'];
   const areas = ['vejiga-hiperactiva','cirugia-reconstructiva-piso-pelvico','complicaciones-quirurgicas-mallas','cirugia-laparoscopica','neuromodulacion-sacra','urologia-reconstructiva-fistulas','incontinencia-urinaria-femenina','disfunciones-sexuales'].map(a => `areas/${a}/`);
   const urls = [...fijas, ...areas].map(u => `  <url><loc>${cfg.base_url}/${u}</loc><lastmod>${hoy}</lastmod><priority>${u === '' ? '1.0' : '0.8'}</priority></url>`);
   const anteriores = (cfg.articulos_anteriores || []).map(a => ({ slug: a.slug, fecha: a.fecha }));
